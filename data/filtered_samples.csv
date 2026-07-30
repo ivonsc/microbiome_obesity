@@ -1,0 +1,279 @@
+sample.ID,BioProject,type,Age,Gender,BMI,Geography,Sequencer,MgsRichness,GeneRichness,enteroType,Disease,IGC2mappedReadCount,IGC2mappedPercent
+ERS328717,PRJEB4336,Control,59.0,Female,27.0,Denmark,Illumina Genome Analyzer II,305,789109,ET-Firmicutes,Healthy,28866624,78.4
+ERS328718,PRJEB4336,Control,69.0,Male,33.0,Denmark,Illumina Genome Analyzer II,260,701257,ET-Firmicutes,Healthy,30290531,79.7
+ERS328721,PRJEB4336,Control,59.0,Female,22.0,Denmark,Illumina Genome Analyzer II,340,850995,ET-Prevotella,Healthy,89541640,82.1
+ERS328724,PRJEB4336,Control,64.0,Male,29.0,Denmark,Illumina Genome Analyzer II,388,873634,ET-Prevotella,Healthy,22534143,74.5
+ERS328726,PRJEB4336,Control,59.0,Female,22.0,Denmark,Illumina Genome Analyzer II,341,847733,ET-Firmicutes,Healthy,29217404,76.8
+ERS328727,PRJEB4336,Control,48.0,Female,32.0,Denmark,Illumina Genome Analyzer II,361,805649,ET-Firmicutes,Healthy,117227923,80.1
+ERS328729,PRJEB4336,Control,54.0,Female,38.0,Denmark,Illumina Genome Analyzer II,298,803804,ET-Firmicutes,Healthy,28707558,79.7
+ERS328731,PRJEB4336,Control,49.0,Female,30.0,Denmark,Illumina Genome Analyzer II,238,627384,ET-Firmicutes,Healthy,27641154,81.8
+ERS328735,PRJEB4336,Control,63.0,Female,33.0,Denmark,Illumina Genome Analyzer II,145,447887,ET-Firmicutes,Healthy,19738248,81.5
+ERS328736,PRJEB4336,Control,49.0,Female,25.0,Denmark,Illumina Genome Analyzer II,382,786643,ET-Firmicutes,Healthy,16370926,80.1
+ERS328739,PRJEB4336,Control,59.0,Female,22.0,Denmark,Illumina Genome Analyzer II,298,693184,ET-Firmicutes,Healthy,16339411,77.9
+ERS328740,PRJEB4336,Control,49.0,Female,34.0,Denmark,Illumina Genome Analyzer II,351,888996,ET-Firmicutes,Healthy,19904860,77.4
+ERS328741,PRJEB4336,Control,49.0,Female,37.0,Denmark,Illumina Genome Analyzer II,206,595790,ET-Firmicutes,Healthy,18775465,79.7
+ERS328743,PRJEB4336,Control,44.0,Female,22.0,Denmark,Illumina Genome Analyzer II,259,700052,ET-Firmicutes,Healthy,18016997,81.8
+ERS328744,PRJEB4336,Control,59.0,Male,35.0,Denmark,Illumina Genome Analyzer II,331,771213,ET-Prevotella,Healthy,12878151,76.5
+ERS328745,PRJEB4336,Control,69.0,Male,22.0,Denmark,Illumina Genome Analyzer II,485,914555,ET-Prevotella,Healthy,14504370,74.0
+ERS328746,PRJEB4336,Control,69.0,Male,35.0,Denmark,Illumina Genome Analyzer II,314,689798,ET-Prevotella,Healthy,16204893,78.1
+ERS328747,PRJEB4336,Control,59.0,Female,32.0,Denmark,Illumina Genome Analyzer II,332,831075,ET-Firmicutes,Healthy,15718167,78.6
+ERS328748,PRJEB4336,Control,54.0,Male,40.0,Denmark,Illumina Genome Analyzer II,178,387438,ET-Prevotella,Healthy,6560935,75.8
+ERS328749,PRJEB4336,Control,49.0,Male,22.0,Denmark,Illumina Genome Analyzer II,347,788549,ET-Firmicutes,Healthy,19593378,80.1
+ERS328750,PRJEB4336,Control,64.0,Male,30.0,Denmark,Illumina Genome Analyzer II,303,658084,ET-Firmicutes,Healthy,13153087,79.0
+ERS328751,PRJEB4336,Control,44.0,Male,24.0,Denmark,Illumina Genome Analyzer II,226,650890,ET-Firmicutes,Healthy,14442368,75.5
+ERS328752,PRJEB4336,Control,54.0,Female,22.0,Denmark,Illumina Genome Analyzer II,303,645596,ET-Firmicutes,Healthy,11115364,77.5
+ERS328753,PRJEB4336,Control,58.0,Male,23.0,Denmark,Illumina Genome Analyzer II,267,694802,ET-Firmicutes,Healthy,14148394,80.4
+ERS328754,PRJEB4336,Control,67.0,Female,20.0,Denmark,Illumina Genome Analyzer II,333,810314,ET-Firmicutes,Healthy,20909384,78.3
+ERS328755,PRJEB4336,Control,59.0,Male,23.0,Denmark,Illumina Genome Analyzer II,230,646507,ET-Firmicutes,Healthy,23647976,80.8
+ERS328756,PRJEB4336,Control,49.0,Male,24.0,Denmark,Illumina Genome Analyzer II,351,861004,ET-Firmicutes,Healthy,11799096,74.0
+ERS328757,PRJEB4336,Control,69.0,Male,23.0,Denmark,Illumina Genome Analyzer II,279,758674,ET-Firmicutes,Healthy,19666286,78.1
+ERS328758,PRJEB4336,Control,64.0,Male,24.0,Denmark,Illumina Genome Analyzer II,304,690431,ET-Firmicutes,Healthy,19645262,79.8
+ERS328759,PRJEB4336,Control,59.0,Male,25.0,Denmark,Illumina Genome Analyzer II,188,609479,ET-Firmicutes,Healthy,21424525,82.1
+ERS328760,PRJEB4336,Control,54.0,Male,23.0,Denmark,Illumina Genome Analyzer II,268,724836,ET-Prevotella,Healthy,11764794,77.4
+ERS328761,PRJEB4336,Control,69.0,Female,30.0,Denmark,Illumina Genome Analyzer II,238,569125,ET-Firmicutes,Healthy,17258132,75.0
+ERS328762,PRJEB4336,Control,54.0,Female,19.0,Denmark,Illumina Genome Analyzer II,296,721445,ET-Firmicutes,Healthy,10500738,77.2
+ERS328763,PRJEB4336,Control,44.0,Female,35.0,Denmark,Illumina Genome Analyzer II,159,459173,ET-Bacteroides,Healthy,20721694,80.7
+ERS328764,PRJEB4336,Control,49.0,Male,25.0,Denmark,Illumina Genome Analyzer II,345,822207,ET-Firmicutes,Healthy,19320951,78.4
+ERS328765,PRJEB4336,Control,69.0,Female,23.0,Denmark,Illumina Genome Analyzer II,308,680573,ET-Firmicutes,Healthy,11746904,76.1
+ERS328766,PRJEB4336,Control,49.0,Female,33.0,Denmark,Illumina Genome Analyzer II,389,870926,ET-Prevotella,Healthy,19275912,74.1
+ERS328767,PRJEB4336,Control,49.0,Female,32.0,Denmark,Illumina Genome Analyzer II,380,885488,ET-Prevotella,Healthy,21074740,75.8
+ERS328768,PRJEB4336,Control,49.0,Male,20.0,Denmark,Illumina Genome Analyzer II,278,731869,ET-Firmicutes,Healthy,19905190,79.1
+ERS328769,PRJEB4336,Control,59.0,Male,30.0,Denmark,Illumina Genome Analyzer II,320,778937,ET-Prevotella,Healthy,19786210,78.4
+ERS328770,PRJEB4336,Control,54.0,Male,25.0,Denmark,Illumina Genome Analyzer II,427,982653,ET-Firmicutes,Healthy,12924254,77.0
+ERS328771,PRJEB4336,Control,54.0,Female,33.0,Denmark,Illumina Genome Analyzer II,213,524023,ET-Firmicutes,Healthy,18441915,78.8
+ERS328772,PRJEB4336,Control,54.0,Female,22.0,Denmark,Illumina Genome Analyzer II,335,854801,ET-Firmicutes,Healthy,19751818,80.7
+ERS328773,PRJEB4336,Control,59.0,Male,33.0,Denmark,Illumina Genome Analyzer II,356,903236,ET-Firmicutes,Healthy,21585387,80.2
+ERS328774,PRJEB4336,Control,64.0,Male,23.0,Denmark,Illumina Genome Analyzer II,398,890717,ET-Firmicutes,Healthy,21501581,75.7
+ERS328775,PRJEB4336,Control,69.0,Female,30.0,Denmark,Illumina Genome Analyzer II,176,486112,ET-Bacteroides,Healthy,21466949,78.5
+ERS328776,PRJEB4336,Control,49.0,Female,37.0,Denmark,Illumina Genome Analyzer II,254,735357,ET-Firmicutes,Healthy,21060444,79.3
+ERS328777,PRJEB4336,Control,59.0,Male,30.0,Denmark,Illumina Genome Analyzer II,389,821247,ET-Prevotella,Healthy,19687311,74.8
+ERS328778,PRJEB4336,Control,54.0,Female,23.0,Denmark,Illumina Genome Analyzer II,263,661561,ET-Firmicutes,Healthy,19466222,79.9
+ERS328779,PRJEB4336,Control,59.0,Male,28.0,Denmark,Illumina Genome Analyzer II,417,939760,ET-Firmicutes,Healthy,18640983,75.2
+ERS328780,PRJEB4336,Control,44.0,Female,20.0,Denmark,Illumina Genome Analyzer II,311,776500,ET-Firmicutes,Healthy,17124644,78.5
+ERS328781,PRJEB4336,Control,54.0,Male,21.0,Denmark,Illumina Genome Analyzer II,190,534578,ET-Firmicutes,Healthy,22773297,80.7
+ERS328782,PRJEB4336,Control,54.0,Female,29.0,Denmark,Illumina Genome Analyzer II,195,527922,ET-Firmicutes,Healthy,22525991,84.0
+ERS328783,PRJEB4336,Control,59.0,Female,36.0,Denmark,Illumina Genome Analyzer II,319,836574,ET-Firmicutes,Healthy,37520125,79.2
+ERS328784,PRJEB4336,Control,49.0,Male,22.0,Denmark,Illumina Genome Analyzer II,365,875267,ET-Firmicutes,Healthy,19177657,78.1
+ERS328785,PRJEB4336,Control,44.0,Female,25.0,Denmark,Illumina Genome Analyzer II,315,779596,ET-Firmicutes,Healthy,19085734,78.0
+ERS328786,PRJEB4336,Control,64.0,Female,40.0,Denmark,Illumina Genome Analyzer II,154,442762,ET-Bacteroides,Healthy,7382048,79.7
+ERS328787,PRJEB4336,Control,54.0,Male,32.0,Denmark,Illumina Genome Analyzer II,234,634820,ET-Firmicutes,Healthy,20585917,81.9
+ERS328788,PRJEB4336,Control,49.0,Female,20.0,Denmark,Illumina Genome Analyzer II,162,466767,ET-Firmicutes,Healthy,18579451,81.3
+ERS328789,PRJEB4336,Control,64.0,Male,30.0,Denmark,Illumina Genome Analyzer II,372,835266,ET-Firmicutes,Healthy,20341985,80.6
+ERS328790,PRJEB4336,Control,69.0,Female,34.0,Denmark,Illumina Genome Analyzer II,327,828202,ET-Firmicutes,Healthy,20743084,79.7
+ERS328791,PRJEB4336,Control,49.0,Female,24.0,Denmark,Illumina Genome Analyzer II,418,908124,ET-Firmicutes,Healthy,21073279,78.2
+ERS328792,PRJEB4336,Control,49.0,Female,36.0,Denmark,Illumina Genome Analyzer II,302,593254,ET-Prevotella,Healthy,18902336,77.6
+ERS328793,PRJEB4336,Control,64.0,Female,20.0,Denmark,Illumina Genome Analyzer II,363,714995,ET-Firmicutes,Healthy,17793822,73.8
+ERS328794,PRJEB4336,Control,59.0,Female,18.0,Denmark,Illumina Genome Analyzer II,263,648786,ET-Firmicutes,Healthy,19141657,80.5
+ERS328795,PRJEB4336,Control,49.0,Female,38.0,Denmark,Illumina Genome Analyzer II,320,819561,ET-Firmicutes,Healthy,21563748,79.5
+ERS328796,PRJEB4336,Control,59.0,Female,22.0,Denmark,Illumina Genome Analyzer II,375,824591,ET-Firmicutes,Healthy,22136498,79.1
+ERS328797,PRJEB4336,Control,54.0,Female,30.0,Denmark,Illumina Genome Analyzer II,266,759363,ET-Firmicutes,Healthy,23379295,81.2
+ERS328798,PRJEB4336,Control,64.0,Male,31.0,Denmark,Illumina Genome Analyzer II,193,470727,ET-Prevotella,Healthy,15065701,78.5
+ERS328799,PRJEB4336,Control,59.0,Female,36.0,Denmark,Illumina Genome Analyzer II,216,580958,ET-Firmicutes,Healthy,25769136,82.1
+ERS328800,PRJEB4336,Control,59.0,Female,21.0,Denmark,Illumina Genome Analyzer II,271,791071,ET-Firmicutes,Healthy,31211208,80.5
+ERS328801,PRJEB4336,Control,55.0,Female,23.0,Denmark,Illumina Genome Analyzer IIx,72,247468,ET-Bacteroides,Healthy,48868817,86.2
+ERS328802,PRJEB4336,Control,58.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,190,554692,ET-Firmicutes,Healthy,44508220,81.4
+ERS328803,PRJEB4336,Control,55.0,Female,22.0,Denmark,Illumina Genome Analyzer IIx,229,692800,ET-Firmicutes,Healthy,42488010,83.4
+ERS328804,PRJEB4336,Control,64.0,Female,28.0,Denmark,Illumina Genome Analyzer IIx,414,980761,ET-Firmicutes,Healthy,35166243,78.0
+ERS328805,PRJEB4336,Control,49.0,Female,31.0,Denmark,Illumina Genome Analyzer IIx,287,808695,ET-Prevotella,Healthy,46215120,83.0
+ERS328806,PRJEB4336,Control,49.0,Male,35.0,Denmark,Illumina Genome Analyzer IIx,278,711095,ET-Firmicutes,Healthy,58486086,82.4
+ERS328807,PRJEB4336,Control,49.0,Female,34.0,Denmark,Illumina Genome Analyzer IIx,178,483056,ET-Firmicutes,Healthy,41623029,81.7
+ERS328808,PRJEB4336,Control,49.0,Female,33.0,Denmark,Illumina Genome Analyzer IIx,264,738993,ET-Firmicutes,Healthy,49648673,82.3
+ERS328809,PRJEB4336,Control,63.0,Male,38.0,Denmark,Illumina Genome Analyzer IIx,302,723338,ET-Firmicutes,Healthy,38900810,80.6
+ERS328810,PRJEB4336,Control,64.0,Female,40.0,Denmark,Illumina Genome Analyzer IIx,411,830459,ET-Prevotella,Healthy,43936374,75.3
+ERS328811,PRJEB4336,Control,53.0,Female,34.0,Denmark,Illumina Genome Analyzer IIx,307,718299,ET-Firmicutes,Healthy,40293864,79.9
+ERS328812,PRJEB4336,Control,55.0,Male,23.0,Denmark,Illumina Genome Analyzer IIx,336,835727,ET-Firmicutes,Healthy,51572225,79.0
+ERS328813,PRJEB4336,Control,59.0,Male,32.0,Denmark,Illumina Genome Analyzer IIx,273,764612,ET-Firmicutes,Healthy,39789633,81.0
+ERS328814,PRJEB4336,Control,64.0,Female,30.0,Denmark,Illumina Genome Analyzer IIx,368,902411,ET-Firmicutes,Healthy,45781478,78.8
+ERS328815,PRJEB4336,Control,69.0,Male,32.0,Denmark,Illumina Genome Analyzer IIx,237,647873,ET-Firmicutes,Healthy,38627791,79.3
+ERS328816,PRJEB4336,Control,48.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,340,850728,ET-Firmicutes,Healthy,39070115,78.4
+ERS328817,PRJEB4336,Control,58.0,Female,30.0,Denmark,Illumina Genome Analyzer IIx,322,797714,ET-Prevotella,Healthy,44737105,81.1
+ERS328818,PRJEB4336,Control,53.0,Female,28.0,Denmark,Illumina Genome Analyzer IIx,292,769841,ET-Firmicutes,Healthy,50530210,76.4
+ERS328819,PRJEB4336,Control,54.0,Male,32.0,Denmark,Illumina Genome Analyzer IIx,260,617041,ET-Firmicutes,Healthy,42509905,77.4
+ERS328820,PRJEB4336,Control,44.0,Female,30.0,Denmark,Illumina Genome Analyzer IIx,229,589574,ET-Firmicutes,Healthy,57362443,82.4
+ERS328821,PRJEB4336,Control,60.0,Female,19.0,Denmark,Illumina Genome Analyzer IIx,305,739924,ET-Firmicutes,Healthy,53682171,77.9
+ERS328822,PRJEB4336,Control,54.0,Female,34.0,Denmark,Illumina HiSeq 2000,152,437023,ET-Prevotella,Healthy,53230251,86.1
+ERS328823,PRJEB4336,Control,49.0,Male,29.0,Denmark,Illumina Genome Analyzer IIx,142,405721,ET-Bacteroides,Healthy,47901207,83.5
+ERS328824,PRJEB4336,Control,53.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,167,421246,ET-Firmicutes,Healthy,48750272,83.0
+ERS328825,PRJEB4336,Control,43.0,Female,31.0,Denmark,Illumina Genome Analyzer IIx,267,755775,ET-Firmicutes,Healthy,44060690,81.2
+ERS328826,PRJEB4336,Control,55.0,Male,23.0,Denmark,Illumina Genome Analyzer IIx,387,895063,ET-Firmicutes,Healthy,38861885,79.9
+ERS328827,PRJEB4336,Control,44.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,148,412452,ET-Bacteroides,Healthy,47632283,84.4
+ERS328828,PRJEB4336,Control,58.0,Female,23.0,Denmark,Illumina Genome Analyzer IIx,354,914188,ET-Firmicutes,Healthy,39142480,80.7
+ERS328829,PRJEB4336,Control,59.0,Male,30.0,Denmark,Illumina Genome Analyzer IIx,359,866577,ET-Firmicutes,Healthy,44775117,80.8
+ERS328830,PRJEB4336,Control,54.0,Female,34.0,Denmark,Illumina Genome Analyzer IIx,367,1001161,ET-Firmicutes,Healthy,39646280,77.2
+ERS328831,PRJEB4336,Control,53.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,331,864899,ET-Firmicutes,Healthy,37826608,75.7
+ERS328832,PRJEB4336,Control,69.0,Female,42.0,Denmark,Illumina HiSeq 2000,246,607977,ET-Firmicutes,Healthy,50968605,83.6
+ERS328833,PRJEB4336,Control,54.0,Male,30.0,Denmark,Illumina Genome Analyzer IIx,359,835958,ET-Prevotella,Healthy,40378834,78.6
+ERS328834,PRJEB4336,Control,59.0,Female,35.0,Denmark,Illumina Genome Analyzer IIx,168,473300,ET-Bacteroides,Healthy,41862571,83.2
+ERS328835,PRJEB4336,Control,64.0,Male,30.0,Denmark,Illumina Genome Analyzer IIx,173,527683,ET-Firmicutes,Healthy,46353102,84.5
+ERS328836,PRJEB4336,Control,63.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,277,766792,ET-Firmicutes,Healthy,42293880,82.4
+ERS328837,PRJEB4336,Control,49.0,Male,33.0,Denmark,Illumina Genome Analyzer IIx,454,980847,ET-Firmicutes,Healthy,38905925,78.2
+ERS328838,PRJEB4336,Control,65.0,Female,22.0,Denmark,Illumina Genome Analyzer IIx,329,847205,ET-Firmicutes,Healthy,42750486,80.7
+ERS328839,PRJEB4336,Control,60.0,Female,21.0,Denmark,Illumina Genome Analyzer IIx,509,1089444,ET-Firmicutes,Healthy,37168411,75.9
+ERS328840,PRJEB4336,Control,54.0,Male,32.0,Denmark,Illumina Genome Analyzer IIx,184,534375,ET-Firmicutes,Healthy,38194474,81.7
+ERS328841,PRJEB4336,Control,58.0,Male,36.0,Denmark,Illumina Genome Analyzer IIx,159,462335,ET-Firmicutes,Healthy,44487230,83.2
+ERS328842,PRJEB4336,Control,43.0,Male,28.0,Denmark,Illumina Genome Analyzer IIx,339,899774,ET-Firmicutes,Healthy,37140669,79.8
+ERS328843,PRJEB4336,Control,54.0,Male,33.0,Denmark,Illumina Genome Analyzer IIx,337,717319,ET-Prevotella,Healthy,42985181,80.3
+ERS328844,PRJEB4336,Control,60.0,Male,31.0,Denmark,Illumina HiSeq 2000,308,821227,ET-Firmicutes,Healthy,46030552,79.4
+ERS328845,PRJEB4336,Control,55.0,Male,24.0,Denmark,Illumina Genome Analyzer IIx,425,953123,ET-Prevotella,Healthy,39185740,78.8
+ERS328846,PRJEB4336,Control,45.0,Female,22.0,Denmark,Illumina Genome Analyzer IIx,195,533317,ET-Firmicutes,Healthy,43497070,84.0
+ERS328847,PRJEB4336,Control,59.0,Female,32.0,Denmark,Illumina Genome Analyzer IIx,201,580460,ET-Firmicutes,Healthy,41774143,83.3
+ERS328848,PRJEB4336,Control,70.0,Male,22.0,Denmark,Illumina Genome Analyzer IIx,302,812223,ET-Firmicutes,Healthy,39251013,81.4
+ERS328849,PRJEB4336,Control,64.0,Male,30.0,Denmark,Illumina Genome Analyzer IIx,241,685062,ET-Firmicutes,Healthy,43213703,84.1
+ERS328850,PRJEB4336,Control,54.0,Female,30.0,Denmark,Illumina Genome Analyzer IIx,245,727449,ET-Prevotella,Healthy,38641714,82.9
+ERS328851,PRJEB4336,Control,59.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,265,486525,ET-Prevotella,Healthy,43909243,81.0
+ERS328852,PRJEB4336,Control,40.0,Female,27.0,Denmark,Illumina Genome Analyzer IIx,230,634360,ET-Firmicutes,Healthy,57532872,84.4
+ERS328853,PRJEB4336,Control,48.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,296,764444,ET-Firmicutes,Healthy,54399399,81.9
+ERS328854,PRJEB4336,Control,64.0,Female,30.0,Denmark,Illumina Genome Analyzer IIx,322,768811,ET-Prevotella,Healthy,53291725,80.3
+ERS328855,PRJEB4336,Control,63.0,Female,29.0,Denmark,Illumina Genome Analyzer IIx,248,704885,ET-Firmicutes,Healthy,49934442,80.6
+ERS328856,PRJEB4336,Control,59.0,Female,28.0,Denmark,Illumina Genome Analyzer IIx,457,946055,ET-Prevotella,Healthy,49769034,77.7
+ERS328857,PRJEB4336,Control,48.0,Female,30.0,Denmark,Illumina Genome Analyzer IIx,387,881612,ET-Firmicutes,Healthy,52758419,79.2
+ERS328858,PRJEB4336,Control,59.0,Female,25.0,Denmark,Illumina Genome Analyzer IIx,367,885262,ET-Firmicutes,Healthy,49862412,79.8
+ERS328859,PRJEB4336,Control,49.0,Female,25.0,Denmark,Illumina Genome Analyzer IIx,208,498414,ET-Firmicutes,Healthy,44559574,81.8
+ERS328860,PRJEB4336,Control,48.0,Female,35.0,Denmark,Illumina Genome Analyzer IIx,280,835882,ET-Firmicutes,Healthy,48115692,82.5
+ERS328861,PRJEB4336,Control,53.0,Female,42.0,Denmark,Illumina Genome Analyzer IIx,262,717653,ET-Firmicutes,Healthy,50476277,82.1
+ERS328862,PRJEB4336,Control,50.0,Female,22.0,Denmark,Illumina Genome Analyzer IIx,286,703099,ET-Firmicutes,Healthy,38445720,77.9
+ERS328863,PRJEB4336,Control,64.0,Female,36.0,Denmark,Illumina HiSeq 2000,229,635978,ET-Firmicutes,Healthy,55377342,85.6
+ERS328864,PRJEB4336,Control,45.0,Male,23.0,Denmark,Illumina Genome Analyzer IIx,339,750390,ET-Prevotella,Healthy,40848840,75.6
+ERS328865,PRJEB4336,Control,59.0,Male,34.0,Denmark,Illumina Genome Analyzer IIx,313,697903,ET-Prevotella,Healthy,40594509,78.3
+ERS328866,PRJEB4336,Control,49.0,Female,32.0,Denmark,Illumina Genome Analyzer IIx,329,821348,ET-Firmicutes,Healthy,40259294,79.4
+ERS328867,PRJEB4336,Control,59.0,Female,36.0,Denmark,Illumina Genome Analyzer IIx,287,782634,ET-Prevotella,Healthy,39193698,80.0
+ERS328868,PRJEB4336,Control,63.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,194,528253,ET-Firmicutes,Healthy,40957255,80.0
+ERS328869,PRJEB4336,Control,48.0,Female,36.0,Denmark,Illumina Genome Analyzer IIx,115,350840,ET-Bacteroides,Healthy,41396747,82.1
+ERS328870,PRJEB4336,Control,39.0,Male,38.0,Denmark,Illumina Genome Analyzer IIx,303,879615,ET-Firmicutes,Healthy,35998565,76.5
+ERS328871,PRJEB4336,Control,64.0,Female,30.0,Denmark,Illumina Genome Analyzer IIx,291,745647,ET-Firmicutes,Healthy,38327692,79.8
+ERS328872,PRJEB4336,Control,64.0,Female,34.0,Denmark,Illumina Genome Analyzer IIx,299,737333,ET-Firmicutes,Healthy,36643822,76.4
+ERS328873,PRJEB4336,Control,53.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,234,699876,ET-Firmicutes,Healthy,38658438,81.1
+ERS328874,PRJEB4336,Control,55.0,Male,22.0,Denmark,Illumina HiSeq 2000,229,691440,ET-Firmicutes,Healthy,52995941,83.4
+ERS328875,PRJEB4336,Control,44.0,Male,33.0,Denmark,Illumina Genome Analyzer IIx,229,697670,ET-Firmicutes,Healthy,54319296,84.0
+ERS328876,PRJEB4336,Control,59.0,Male,32.0,Denmark,Illumina Genome Analyzer IIx,296,790079,ET-Prevotella,Healthy,42913599,79.7
+ERS328877,PRJEB4336,Control,45.0,Male,25.0,Denmark,Illumina Genome Analyzer IIx,260,584893,ET-Prevotella,Healthy,45954550,82.0
+ERS328878,PRJEB4336,Control,59.0,Male,37.0,Denmark,Illumina Genome Analyzer IIx,310,820835,ET-Prevotella,Healthy,45070454,81.1
+ERS328879,PRJEB4336,Control,69.0,Male,32.0,Denmark,Illumina Genome Analyzer IIx,147,450786,ET-Bacteroides,Healthy,41152709,84.4
+ERS328880,PRJEB4336,Control,48.0,Female,41.0,Denmark,Illumina Genome Analyzer IIx,212,581298,ET-Firmicutes,Healthy,42091037,81.9
+ERS328881,PRJEB4336,Control,58.0,Male,41.0,Denmark,Illumina Genome Analyzer IIx,340,912710,ET-Firmicutes,Healthy,41501973,79.5
+ERS328882,PRJEB4336,Control,50.0,Male,25.0,Denmark,Illumina Genome Analyzer IIx,302,801967,ET-Firmicutes,Healthy,47172846,80.3
+ERS328883,PRJEB4336,Control,49.0,Male,32.0,Denmark,Illumina Genome Analyzer IIx,278,747129,ET-Firmicutes,Healthy,54113088,81.8
+ERS328884,PRJEB4336,Control,53.0,Male,31.0,Denmark,Illumina Genome Analyzer IIx,283,753285,ET-Firmicutes,Healthy,44541030,78.1
+ERS328885,PRJEB4336,Control,64.0,Male,29.0,Denmark,Illumina Genome Analyzer IIx,357,861746,ET-Firmicutes,Healthy,45925894,79.8
+ERS328886,PRJEB4336,Control,49.0,Female,36.0,Denmark,Illumina Genome Analyzer IIx,319,806361,ET-Firmicutes,Healthy,44283564,79.8
+ERS328887,PRJEB4336,Control,50.0,Female,24.0,Denmark,Illumina Genome Analyzer IIx,307,723319,ET-Prevotella,Healthy,42569071,77.2
+ERS328888,PRJEB4336,Control,64.0,Male,31.0,Denmark,Illumina HiSeq 2000,248,740917,ET-Firmicutes,Healthy,49731359,84.6
+ERS328889,PRJEB4336,Control,38.0,Male,33.0,Denmark,Illumina Genome Analyzer IIx,297,770499,ET-Firmicutes,Healthy,38173344,82.1
+ERS328890,PRJEB4336,Control,59.0,Female,21.0,Denmark,Illumina Genome Analyzer IIx,174,478377,ET-Firmicutes,Healthy,46158737,82.3
+ERS328891,PRJEB4336,Control,60.0,Female,24.0,Denmark,Illumina Genome Analyzer IIx,140,389870,ET-Bacteroides,Healthy,45898690,80.0
+ERS328892,PRJEB4336,Control,44.0,Male,30.0,Denmark,Illumina Genome Analyzer IIx,215,585781,ET-Firmicutes,Healthy,42200589,82.5
+ERS328893,PRJEB4336,Control,55.0,Female,22.0,Denmark,Illumina Genome Analyzer IIx,310,784753,ET-Firmicutes,Healthy,51764949,80.2
+ERS328894,PRJEB4336,Control,58.0,Female,37.0,Denmark,Illumina Genome Analyzer IIx,192,466817,ET-Firmicutes,Healthy,58185773,83.8
+ERS328895,PRJEB4336,Control,55.0,Female,23.0,Denmark,Illumina Genome Analyzer IIx,366,881399,ET-Prevotella,Healthy,59422937,81.7
+ERS328896,PRJEB4336,Control,59.0,Female,41.0,Denmark,Illumina Genome Analyzer IIx,287,761916,ET-Firmicutes,Healthy,53940369,83.8
+ERS328897,PRJEB4336,Control,59.0,Female,31.0,Denmark,Illumina Genome Analyzer IIx,240,685357,ET-Firmicutes,Healthy,58002461,84.1
+ERS328898,PRJEB4336,Control,38.0,Female,34.0,Denmark,Illumina Genome Analyzer IIx,164,405710,ET-Firmicutes,Healthy,59820517,84.9
+ERS328899,PRJEB4336,Control,50.0,Female,36.0,Denmark,Illumina HiSeq 2000,279,728764,ET-Firmicutes,Healthy,53387974,84.4
+ERS328900,PRJEB4336,Control,50.0,Female,32.0,Denmark,Illumina HiSeq 2000,209,645045,ET-Firmicutes,Healthy,71794716,82.0
+ERS328901,PRJEB4336,Control,69.0,Male,43.0,Denmark,Illumina HiSeq 2000,408,799557,ET-Prevotella,Healthy,51540145,77.9
+ERS328902,PRJEB4336,Control,49.0,Male,31.0,Denmark,Illumina HiSeq 2000,298,836163,ET-Firmicutes,Healthy,59019792,83.9
+ERS328903,PRJEB4336,Control,54.0,Female,24.0,Denmark,Illumina HiSeq 2000,305,710416,ET-Firmicutes,Healthy,67300972,83.7
+ERS328904,PRJEB4336,Control,55.0,Female,30.0,Denmark,Illumina HiSeq 2000,366,817229,ET-Firmicutes,Healthy,70905275,84.8
+ERS328905,PRJEB4336,Control,60.0,Female,46.0,Denmark,Illumina HiSeq 2000,333,891790,ET-Firmicutes,Healthy,73413586,83.3
+ERS328906,PRJEB4336,Control,45.0,Male,23.0,Denmark,Illumina HiSeq 2000,367,856068,ET-Firmicutes,Healthy,68379391,80.8
+ERS328907,PRJEB4336,Control,60.0,Female,35.0,Denmark,Illumina HiSeq 2000,270,767089,ET-Firmicutes,Healthy,75669784,83.8
+ERS328908,PRJEB4336,Control,50.0,Male,45.0,Denmark,Illumina HiSeq 2000,184,599070,ET-Firmicutes,Healthy,86640834,86.5
+ERS328909,PRJEB4336,Control,65.0,Female,24.0,Denmark,Illumina HiSeq 2000,377,948434,ET-Prevotella,Healthy,56323125,80.5
+ERS328910,PRJEB4336,Control,49.0,Female,22.0,Denmark,Illumina HiSeq 2000,289,841972,ET-Firmicutes,Healthy,73892123,81.1
+ERS328911,PRJEB4336,Control,54.0,Female,37.0,Denmark,Illumina HiSeq 2000,333,855449,ET-Firmicutes,Healthy,80792133,84.2
+ERS328912,PRJEB4336,Control,55.0,Female,41.0,Denmark,Illumina HiSeq 2000,250,672513,ET-Firmicutes,Healthy,69027904,84.3
+ERS328913,PRJEB4336,Control,50.0,Male,25.0,Denmark,Illumina HiSeq 2000,340,891041,ET-Firmicutes,Healthy,74004203,81.6
+ERS328914,PRJEB4336,Control,55.0,Female,32.0,Denmark,Illumina HiSeq 2000,203,598353,ET-Firmicutes,Healthy,93156403,85.1
+ERS328915,PRJEB4336,Control,54.0,Female,23.0,Denmark,Illumina HiSeq 2000,193,544576,ET-Firmicutes,Healthy,78994119,84.1
+ERS328916,PRJEB4336,Control,49.0,Female,33.0,Denmark,Illumina HiSeq 2000,324,810325,ET-Firmicutes,Healthy,58685916,83.0
+ERS328917,PRJEB4336,Control,55.0,Female,37.0,Denmark,Illumina HiSeq 2000,306,874764,ET-Prevotella,Healthy,71355275,83.6
+ERS328918,PRJEB4336,Control,50.0,Female,22.0,Denmark,Illumina HiSeq 2000,385,887548,ET-Prevotella,Healthy,69767860,81.0
+ERS328919,PRJEB4336,Control,54.0,Female,32.0,Denmark,Illumina HiSeq 2000,167,443444,ET-Firmicutes,Healthy,99583061,86.8
+ERS328920,PRJEB4336,Control,54.0,Female,30.0,Denmark,Illumina HiSeq 2000,377,855704,ET-Firmicutes,Healthy,80294806,80.8
+ERS328921,PRJEB4336,Control,60.0,Female,32.0,Denmark,Illumina HiSeq 2000,191,593318,ET-Firmicutes,Healthy,62633232,85.1
+ERS328922,PRJEB4336,Control,66.0,Female,31.0,Denmark,Illumina HiSeq 2000,139,430725,ET-Firmicutes,Healthy,56917422,83.6
+ERS328923,PRJEB4336,Control,60.0,Male,37.0,Denmark,Illumina HiSeq 2000,147,452331,ET-Bacteroides,Healthy,72230568,85.4
+ERS328924,PRJEB4336,Control,70.0,Female,34.0,Denmark,Illumina HiSeq 2000,140,466844,ET-Firmicutes,Healthy,82392093,84.8
+ERS328925,PRJEB4336,Control,70.0,Male,34.0,Denmark,Illumina HiSeq 2000,311,649148,ET-Prevotella,Healthy,69841661,84.5
+ERS328926,PRJEB4336,Control,50.0,Male,32.0,Denmark,Illumina HiSeq 2000,204,565108,ET-Firmicutes,Healthy,74074201,85.5
+ERS328927,PRJEB4336,Control,50.0,Female,22.0,Denmark,Illumina HiSeq 2000,222,632447,ET-Firmicutes,Healthy,87083537,86.3
+ERS328928,PRJEB4336,Control,55.0,Female,23.0,Denmark,Illumina HiSeq 2000,369,921017,ET-Firmicutes,Healthy,82600579,83.2
+ERS328929,PRJEB4336,Control,60.0,Female,24.0,Denmark,Illumina HiSeq 2000,200,518581,ET-Firmicutes,Healthy,94207823,85.4
+ERS328930,PRJEB4336,Control,55.0,Female,33.0,Denmark,Illumina HiSeq 2000,350,909787,ET-Firmicutes,Healthy,58172557,82.3
+ERS328931,PRJEB4336,Control,70.0,Female,30.0,Denmark,Illumina HiSeq 2000,333,802924,ET-Prevotella,Healthy,72692548,82.9
+ERS328932,PRJEB4336,Control,60.0,Male,30.0,Denmark,Illumina HiSeq 2000,308,809638,ET-Firmicutes,Healthy,71768271,82.9
+ERS328933,PRJEB4336,Control,60.0,Male,21.0,Denmark,Illumina HiSeq 2000,297,823401,ET-Firmicutes,Healthy,72510016,84.0
+ERS328934,PRJEB4336,Control,55.0,Male,24.0,Denmark,Illumina HiSeq 2000,280,650073,ET-Firmicutes,Healthy,93828878,86.3
+ERS328935,PRJEB4336,Control,45.0,Male,24.0,Denmark,Illumina HiSeq 2000,235,653904,ET-Firmicutes,Healthy,80621555,85.2
+ERS328936,PRJEB4336,Control,60.0,Male,30.0,Denmark,Illumina HiSeq 2000,392,946054,ET-Prevotella,Healthy,70984958,80.6
+ERS328937,PRJEB4336,Control,71.0,Female,20.0,Denmark,Illumina HiSeq 2000,55,119991,ET-Bacteroides,Healthy,85746445,83.4
+ERS328938,PRJEB4336,Control,56.0,Male,24.0,Denmark,Illumina HiSeq 2000,314,797031,ET-Prevotella,Healthy,58575676,82.3
+ERS328939,PRJEB4336,Control,55.0,Female,35.0,Denmark,Illumina HiSeq 2000,216,647456,ET-Firmicutes,Healthy,74550309,85.2
+ERS328940,PRJEB4336,Control,55.0,Male,21.0,Denmark,Illumina HiSeq 2000,326,870740,ET-Prevotella,Healthy,68352438,82.9
+ERS328941,PRJEB4336,Control,50.0,Female,30.0,Denmark,Illumina HiSeq 2000,199,582756,ET-Firmicutes,Healthy,88119506,86.3
+ERS328942,PRJEB4336,Control,49.0,Female,22.0,Denmark,Illumina HiSeq 2000,131,469291,ET-Bacteroides,Healthy,61246399,86.2
+ERS328943,PRJEB4336,Control,70.0,Female,23.0,Denmark,Illumina HiSeq 2000,242,491031,ET-Firmicutes,Healthy,69762524,84.4
+ERS328944,PRJEB4336,Control,60.0,Female,33.0,Denmark,Illumina HiSeq 2000,210,538383,ET-Firmicutes,Healthy,58079808,83.9
+ERS328945,PRJEB4336,Control,45.0,Female,19.0,Denmark,Illumina HiSeq 2000,304,807066,ET-Prevotella,Healthy,71506396,84.0
+ERS328946,PRJEB4336,Control,61.0,Female,33.0,Denmark,Illumina HiSeq 2000,309,721177,ET-Prevotella,Healthy,58163973,83.9
+ERS328947,PRJEB4336,Control,65.0,Female,37.0,Denmark,Illumina HiSeq 2000,308,801877,ET-Firmicutes,Healthy,72116819,85.3
+ERS328948,PRJEB4336,Control,54.0,Male,18.0,Denmark,Illumina HiSeq 2000,416,979766,ET-Firmicutes,Healthy,66713870,79.3
+ERS328949,PRJEB4336,Control,55.0,Male,34.0,Denmark,Illumina HiSeq 2000,344,721426,ET-Prevotella,Healthy,73511608,84.7
+ERS328950,PRJEB4336,Control,71.0,Female,21.0,Denmark,Illumina HiSeq 2000,298,707433,ET-Prevotella,Healthy,73215215,85.3
+ERS328951,PRJEB4336,Control,55.0,Female,32.0,Denmark,Illumina HiSeq 2000,119,386130,ET-Bacteroides,Healthy,65823648,85.1
+ERS328952,PRJEB4336,Control,60.0,Male,35.0,Denmark,Illumina HiSeq 2000,244,734386,ET-Firmicutes,Healthy,69990604,83.6
+ERS328953,PRJEB4336,Control,61.0,Male,23.0,Denmark,Illumina HiSeq 2000,254,701558,ET-Prevotella,Healthy,63210352,82.6
+ERS328954,PRJEB4336,Control,56.0,Male,23.0,Denmark,Illumina HiSeq 2000,336,733463,ET-Prevotella,Healthy,69179167,83.9
+ERS328955,PRJEB4336,Control,45.0,Female,33.0,Denmark,Illumina HiSeq 2000,283,761005,ET-Firmicutes,Healthy,72049252,83.2
+ERS328956,PRJEB4336,Control,60.0,Male,30.0,Denmark,Illumina HiSeq 2000,426,952032,ET-Firmicutes,Healthy,70321646,79.9
+ERS328957,PRJEB4336,Control,66.0,Male,20.0,Denmark,Illumina HiSeq 2000,380,934631,ET-Firmicutes,Healthy,75863680,82.8
+ERS328958,PRJEB4336,Control,71.0,Male,23.0,Denmark,Illumina HiSeq 2000,374,829866,ET-Firmicutes,Healthy,65592105,81.9
+ERS328959,PRJEB4336,Control,45.0,Female,31.0,Denmark,Illumina HiSeq 2000,197,584914,ET-Firmicutes,Healthy,65705323,85.0
+ERS328960,PRJEB4336,Control,55.0,Male,31.0,Denmark,Illumina HiSeq 2000,267,764292,ET-Firmicutes,Healthy,74138267,84.0
+ERS328961,PRJEB4336,Control,61.0,Female,36.0,Denmark,Illumina HiSeq 2000,343,899272,ET-Firmicutes,Healthy,68937169,83.8
+ERS328962,PRJEB4336,Control,51.0,Male,31.0,Denmark,Illumina HiSeq 2000,338,936062,ET-Firmicutes,Healthy,62392685,82.1
+ERS328963,PRJEB4336,Control,65.0,Male,36.0,Denmark,Illumina HiSeq 2000,269,623160,ET-Prevotella,Healthy,61274615,83.4
+ERS328964,PRJEB4336,Control,61.0,Male,23.0,Denmark,Illumina HiSeq 2000,484,1057380,ET-Firmicutes,Healthy,59327716,79.2
+ERS328965,PRJEB4336,Control,51.0,Male,29.0,Denmark,Illumina HiSeq 2000,294,823624,ET-Firmicutes,Healthy,72291357,84.1
+ERS328966,PRJEB4336,Control,66.0,Male,32.0,Denmark,Illumina HiSeq 2000,380,955855,ET-Firmicutes,Healthy,76094152,82.1
+ERS328967,PRJEB4336,Control,55.0,Male,34.0,Denmark,Illumina HiSeq 2000,298,797001,ET-Firmicutes,Healthy,70071462,84.3
+ERS328968,PRJEB4336,Control,56.0,Female,23.0,Denmark,Illumina HiSeq 2000,419,735271,ET-Firmicutes,Healthy,79681068,82.6
+ERS328969,PRJEB4336,Control,61.0,Female,19.0,Denmark,Illumina HiSeq 2000,120,418695,ET-Bacteroides,Healthy,70255227,86.3
+ERS328970,PRJEB4336,Control,51.0,Male,30.0,Denmark,Illumina HiSeq 2000,459,935701,ET-Prevotella,Healthy,69766253,82.4
+ERS328971,PRJEB4336,Control,65.0,Female,31.0,Denmark,Illumina HiSeq 2000,346,841088,ET-Firmicutes,Healthy,62503431,82.2
+ERS328972,PRJEB4336,Control,56.0,Male,30.0,Denmark,Illumina HiSeq 2000,297,733699,ET-Prevotella,Healthy,66782646,84.7
+ERS328973,PRJEB4336,Control,61.0,Female,21.0,Denmark,Illumina HiSeq 2000,209,630276,ET-Firmicutes,Healthy,64141294,84.8
+ERS328974,PRJEB4336,Control,61.0,Female,20.0,Denmark,Illumina HiSeq 2000,227,659137,ET-Firmicutes,Healthy,76608094,86.2
+ERS328975,PRJEB4336,Control,46.0,Female,40.0,Denmark,Illumina HiSeq 2000,336,754150,ET-Firmicutes,Healthy,73731045,85.2
+ERS328976,PRJEB4336,Control,51.0,Male,34.0,Denmark,Illumina HiSeq 2000,250,506071,ET-Prevotella,Healthy,74089767,83.6
+ERS328977,PRJEB4336,Control,56.0,Male,25.0,Denmark,Illumina HiSeq 2000,430,924977,ET-Prevotella,Healthy,76472916,80.4
+ERS328978,PRJEB4336,Control,60.0,Female,31.0,Denmark,Illumina HiSeq 2000,344,840690,ET-Prevotella,Healthy,52484324,84.0
+ERS328979,PRJEB4336,Control,60.0,Female,30.0,Denmark,Illumina HiSeq 2000,433,978577,ET-Prevotella,Healthy,48766631,79.0
+ERS328980,PRJEB4336,Control,50.0,Female,34.0,Denmark,Illumina HiSeq 2000,313,794628,ET-Firmicutes,Healthy,69181849,81.9
+ERS328981,PRJEB4336,Control,56.0,Male,19.0,Denmark,Illumina HiSeq 2000,170,528324,ET-Firmicutes,Healthy,74162224,84.9
+ERS328982,PRJEB4336,Control,71.0,Male,34.0,Denmark,Illumina HiSeq 2000,314,814537,ET-Firmicutes,Healthy,63927076,79.2
+ERS328983,PRJEB4336,Control,71.0,Female,23.0,Denmark,Illumina HiSeq 2000,367,945845,ET-Firmicutes,Healthy,73985741,82.1
+ERS328984,PRJEB4336,Control,46.0,Male,29.0,Denmark,Illumina HiSeq 2000,257,704131,ET-Firmicutes,Healthy,84221499,84.7
+ERS328985,PRJEB4336,Control,56.0,Male,38.0,Denmark,Illumina HiSeq 2000,345,813226,ET-Prevotella,Healthy,81818716,83.7
+ERS328986,PRJEB4336,Control,56.0,Female,20.0,Denmark,Illumina HiSeq 2000,374,911264,ET-Firmicutes,Healthy,75254663,80.4
+ERS328987,PRJEB4336,Control,51.0,Female,22.0,Denmark,Illumina HiSeq 2000,409,922559,ET-Firmicutes,Healthy,76255815,83.1
+ERS328988,PRJEB4336,Control,51.0,Male,23.0,Denmark,Illumina HiSeq 2000,349,863381,ET-Firmicutes,Healthy,75496976,80.9
+ERS328989,PRJEB4336,Control,60.0,Female,32.0,Denmark,Illumina HiSeq 2000,324,806287,ET-Firmicutes,Healthy,75505946,82.2
+ERS328990,PRJEB4336,Control,60.0,Male,34.0,Denmark,Illumina HiSeq 2000,289,793200,ET-Firmicutes,Healthy,71739140,83.6
+ERS328991,PRJEB4336,Control,65.0,Male,36.0,Denmark,Illumina HiSeq 2000,365,989570,ET-Firmicutes,Healthy,78132133,82.5
+ERS328992,PRJEB4336,Control,51.0,Male,39.0,Denmark,Illumina HiSeq 2000,240,703786,ET-Firmicutes,Healthy,77246896,84.1
+ERS328993,PRJEB4336,Control,51.0,Male,31.0,Denmark,Illumina HiSeq 2000,110,302286,ET-Bacteroides,Healthy,82782171,87.3
+ERS328994,PRJEB4336,Control,61.0,Female,20.0,Denmark,Illumina HiSeq 2000,351,887907,ET-Firmicutes,Healthy,71568459,82.8
+ERS328995,PRJEB4336,Control,61.0,Male,31.0,Denmark,Illumina HiSeq 2000,263,766260,ET-Firmicutes,Healthy,91250619,84.4
+ERS328996,PRJEB4336,Control,46.0,Male,24.0,Denmark,Illumina HiSeq 2000,408,1060284,ET-Prevotella,Healthy,83819214,81.1
+ERS328997,PRJEB4336,Control,60.0,Female,24.0,Denmark,Illumina HiSeq 2000,487,1030593,ET-Firmicutes,Healthy,67540163,78.9
+ERS328998,PRJEB4336,Control,40.0,Female,40.0,Denmark,Illumina HiSeq 2000,294,894199,ET-Firmicutes,Healthy,71615859,81.9
+ERS328999,PRJEB4336,Control,60.0,Female,33.0,Denmark,Illumina HiSeq 2000,387,912961,ET-Firmicutes,Healthy,68139767,83.1
+ERS329000,PRJEB4336,Control,50.0,Female,35.0,Denmark,Illumina HiSeq 2000,271,781145,ET-Firmicutes,Healthy,81894792,85.2
+ERS329001,PRJEB4336,Control,70.0,Male,32.0,Denmark,Illumina HiSeq 2000,286,715415,ET-Firmicutes,Healthy,68950091,83.6
+ERS329002,PRJEB4336,Control,61.0,Male,22.0,Denmark,Illumina HiSeq 2000,376,992291,ET-Firmicutes,Healthy,68044655,80.7
+ERS329003,PRJEB4336,Control,61.0,Female,31.0,Denmark,Illumina HiSeq 2000,224,566949,ET-Firmicutes,Healthy,81228536,86.6
+ERS329004,PRJEB4336,Control,55.0,Female,25.0,Denmark,Illumina HiSeq 2000,232,647454,ET-Firmicutes,Healthy,71138010,84.5
+ERS329005,PRJEB4336,Control,60.0,Male,23.0,Denmark,Illumina HiSeq 2000,400,1016489,ET-Firmicutes,Healthy,73342603,81.2
+ERS329006,PRJEB4336,Control,50.0,Male,33.0,Denmark,Illumina HiSeq 2000,182,600814,ET-Firmicutes,Healthy,72530643,86.1
+ERS329007,PRJEB4336,Control,66.0,Female,36.0,Denmark,Illumina HiSeq 2000,159,504899,ET-Firmicutes,Healthy,86931090,86.6

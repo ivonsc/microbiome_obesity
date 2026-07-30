@@ -1,0 +1,7 @@
+The gut microbiome is increasingly recognized as a contributing factor in host metabolism, immune function, and energy regulation. We applied interpretable machine learning techniques to 16S rRNA sequencing data from the MetaHIT cohort (ERP003612) to predict obesity status from operational taxonomic unit (OTU) profiles.
+
+We evaluated several supervised classifiers (RandomForest, CatBoost, LightGBM, XGBoost, GBM, LogReg, and NaiveBayes), addressing class imbalance with SMOTE and assessing performance using nested 5×5 cross-validation (inner CV for hyperparameter optimisation, outer CV for unbiased performance estimation). Model interpretability was achieved with SHAP (SHapley Additive exPlanations) to identify the most predictive microbial features.
+
+RandomForest achieved the highest ROC AUC (0.678 ± 0.039), followed by CatBoost (0.674 ± 0.056). The top SHAP-ranked OTU clusters were dominated by the phylum Firmicutes and Bacteroidetes, including genera such as Clostridium, Coprobacillus, Odoribacter, and Blautia and families like Clostridiaceae, Ruminococcaceae, and Lachnospiraceae. These results are consistent with previous reports linking members of the Firmicutes phylum (e.g., Ruminococcaceae, Lachnospiraceae) to metabolic phenotypes.
+
+Overall, our results support the utility of interpretable ML for analysing microbiome data and prioritising taxa potentially associated with obesity, providing a reproducible framework for hypothesis generation and future experimental validation.

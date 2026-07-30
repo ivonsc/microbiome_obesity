@@ -1,0 +1,23 @@
+﻿project id	phenotype1	term1	phenotype2	term2	scientific name	ncbi taxon id	taxonomic rank	LDA
+PRJEB4336	D006262	Health	D009765	Obesity	Butyrivibrio	830	genus	-4.576630115509033
+PRJEB4336	D006262	Health	D009765	Obesity	Butyrivibrio crossotus	45851	species	-4.538050174713135
+PRJEB4336	D006262	Health	D050177	Overweight	Bacteroides massiliensis	204516	species	-4.2855000495910645
+PRJEB4336	D006262	Health	D009765	Obesity	Bacteroides massiliensis	204516	species	-3.998729944229126
+PRJEB4336	D006262	Health	D050177	Overweight	unclassified Erysipelotrichaceae	433334	genus	-3.815340042114258
+PRJEB4336	D006262	Health	D009765	Obesity	Clostridium sp. L2-50	411489	species	-3.7787399291992188
+PRJEB4336	D006262	Health	D009765	Obesity	Roseburia intestinalis	166486	species	-3.6815900802612305
+PRJEB4336	D006262	Health	D009765	Obesity	[Ruminococcus] torques	33039	species	-3.5552000999450684
+PRJEB4336	D006262	Health	D009765	Obesity	Klebsiella	570	genus	-3.2380599975585938
+PRJEB4336	D006262	Health	D009765	Obesity	Klebsiella pneumoniae	573	species	-3.037559986114502
+PRJEB4336	D006262	Health	D009765	Obesity	Bifidobacterium bifidum	1681	species	-2.4252400398254395
+PRJEB4336	D006262	Health	D009765	Obesity	[Clostridium] symbiosum	1512	species	-2.4146900177001953
+PRJEB4336	D006262	Health	D009765	Obesity	Dorea formicigenerans	39486	species	2.86434006690979
+PRJEB4336	D006262	Health	D009765	Obesity	Odoribacter	283168	genus	3.304610013961792
+PRJEB4336	D006262	Health	D009765	Obesity	Dorea longicatena	88431	species	3.308690071105957
+PRJEB4336	D006262	Health	D009765	Obesity	Bacteroides fragilis	817	species	3.5414700508117676
+PRJEB4336	D006262	Health	D009765	Obesity	Blautia	572511	genus	3.567049980163574
+PRJEB4336	D006262	Health	D009765	Obesity	Phascolarctobacterium succinatutens	626940	species	3.586289882659912
+PRJEB4336	D006262	Health	D009765	Obesity	Phascolarctobacterium	33024	genus	3.6105799674987793
+PRJEB4336	D006262	Health	D050177	Overweight	Bacteroides fragilis	817	species	3.851439952850342
+PRJEB4336	D006262	Health	D009765	Obesity	Ruminococcus bromii	40518	species	4.105179786682129
+PRJEB4336	D006262	Health	D050177	Overweight	Eubacterium	1730	genus	4.564380168914795
