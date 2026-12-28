@@ -9,8 +9,6 @@ This repository accompanies the paper:
 
 <img width="1906" height="1020" alt="image" src="https://github.com/user-attachments/assets/4ee5c566-881e-4c8d-a4fa-5622de3b570b" />
 
----
-
 ## Study summary
 
 - **Data:** 16S rRNA amplicon data from the MetaHIT cohort (ENA accession ERP003612), originally profiled by Le Chatelier et al. (2013) using metagenomic sequencing. The 16S data for the same individuals is used here.
