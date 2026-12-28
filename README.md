@@ -6,8 +6,6 @@ The project focuses on the **clinically relevant pre-treatment scenario (baselin
 
 <img width="1902" height="1025" alt="image" src="https://github.com/user-attachments/assets/13f16ce7-d71a-40d8-b21a-eb4d730808a5" />
 
----
-
 ## Motivation
 
 Pathologic complete response (pCR) after neoadjuvant therapy is a strong prognostic marker in breast cancer. Accurate prediction of pCR at baseline could support treatment planning and patient stratification; however, predictive performance varies widely across imaging-only and multimodal approaches.
