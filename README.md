@@ -4,6 +4,8 @@
 
 The project focuses on the **clinically relevant pre-treatment scenario (baseline / T0)** and benchmarks **unimodal and multimodal learning approaches** under a consistent evaluation protocol.
 
+<img width="1902" height="1025" alt="image" src="https://github.com/user-attachments/assets/13f16ce7-d71a-40d8-b21a-eb4d730808a5" />
+
 ---
 
 ## Motivation
@@ -14,7 +16,7 @@ In practice, clinical variables often provide strong baseline performance, and i
 
 Key question: How much additional predictive value does baseline DCE-MRI provide beyond established clinical features for pCR prediction?
 <p align="center">
-<img src="assets/clinical_context.png" width="700px">
+<img width="1745" height="1012" alt="clinical_context" src="https://github.com/user-attachments/assets/1e0e1df3-3bb6-4ce5-8110-682b1d33426c" />
 </p>
 
 This repository provides:
@@ -64,7 +66,7 @@ The imaging component includes:
 - Tumor segmentation masks
 - Official train/validation/test splits
 <p align="center">
-<img src="assets/exp_pipeline.png" width="700px">
+<img width="688" height="355" alt="exp_pipeline" src="https://github.com/user-attachments/assets/45648753-29e8-4901-a93e-444c73bcbc93" />
 </p>
 
 ### Clinical Data
@@ -122,7 +124,7 @@ Each patient is represented using a **2.5D multi-phase strategy**:
 
 This results in a **9-channel input tensor** of shape: (9, H, W)
 <p align="center">
-<img src="assets/mri_representation.png" width="700px">
+<img width="1726" height="756" alt="mri_representation" src="https://github.com/user-attachments/assets/5cd65429-76ac-4efd-9679-0ed4e2e6344a" />
 </p>
 
 ---
@@ -157,7 +159,7 @@ Two fusion strategies are evaluated:
   \( p_{final} = \alpha\, p_{clin} + (1-\alpha)\, p_{img} \)
 - \( \alpha \) optimized on the validation set to maximize AUROC (optimal \( \alpha = 0.17 \))
 <p align="center">
-<img src="assets/models.png" width="700px">
+<img width="1892" height="812" alt="models" src="https://github.com/user-attachments/assets/5b73554e-161c-4216-9147-5a77b40d345b" />
 </p>
 ---
 
@@ -177,9 +179,11 @@ Two fusion strategies are evaluated:
 - 95% confidence intervals for AUROC: Hanley & McNeil
 - Imaging-only models: 99 test patients; clinical-only and multimodal models: 96 test patients with complete clinical data (30 pCR, 66 non-pCR)
 <p align="center">
-<img src="assets/dataset_split.png" width="700px">
+<img width="1712" height="742" alt="dataset_split" src="https://github.com/user-attachments/assets/0ffd08d8-0d47-4ecd-866a-25bcaf3218cb" />
+<width="700px">
 </p>
 ---
+
 
 ## Results (held-out test set)
 
