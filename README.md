@@ -20,6 +20,9 @@ This repository accompanies the paper:
 - **Models:** XGBoost, LightGBM, Random Forest, CatBoost, GBM, Logistic Regression, Gaussian Naive Bayes (and SVM in the paper's methods).
 - **Evaluation:** nested 5×5 stratified cross-validation. SMOTE is applied only to training folds. Feature selection with SHAP is done within each fold, followed by a fold-wise consensus of the top 20 OTUs.
 
+<img width="1895" height="753" alt="image" src="https://github.com/user-attachments/assets/09313eab-8d1d-4cd7-a8d4-ccda48cb17c3" />
+
+
 ## Results
 
 Nested 5×5 cross-validation, mean ± standard deviation across outer folds (Table 1 of the paper):
@@ -86,6 +89,8 @@ The paper is the reference. The notebooks in this repository evolved during the 
 - The sample is relatively small and comes from a single cohort, which limits generalisability.
 - The data are cross-sectional, so no causal or longitudinal conclusions can be drawn.
 - Only 16S rRNA-derived taxonomic profiles are used, which does not capture microbial function, gene expression or metabolic output.
+
+<img width="1907" height="752" alt="image" src="https://github.com/user-attachments/assets/49b93841-e046-4ad6-8a35-a2bb30c4a880" />
 
 ## Citation
 
