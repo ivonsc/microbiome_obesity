@@ -6,7 +6,6 @@ This repository accompanies the paper:
 
 > Sánchez-Cárdenas, I.-T., Cárdenas, M.-I. *Predicting Obesity-Related Phenotypes from the Human Gut Microbiome Using Machine Learning.* CIABiomed 2025, Springer LNCS vol. 16148. https://doi.org/10.1007/978-3-032-10661-2_39
 
-The PDF of the paper is in [`paper/`](paper/Sanchez-Cardenas_Cardenas_CIABiomed2025.pdf). The paper is the reference description of the study. The code here is a supplementary implementation; see [Code status](#code-status).
 
 <img width="1906" height="1020" alt="image" src="https://github.com/user-attachments/assets/4ee5c566-881e-4c8d-a4fa-5622de3b570b" />
 
