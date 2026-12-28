@@ -3,6 +3,7 @@
 **ISPY2-Breast-MultimodalAI** is a reproducible benchmark for **baseline prediction of pathologic complete response (pCR)** in breast cancer, integrating **dynamic contrast-enhanced MRI (DCE-MRI)** and **clinical variables** from the **I-SPY2 trial**.
 
 The project focuses on the **clinically relevant pre-treatment scenario (baseline / T0)** and benchmarks **unimodal and multimodal learning approaches** under a consistent evaluation protocol.
+<img width="1908" height="971" alt="image" src="https://github.com/user-attachments/assets/dc927012-1de6-4169-96fe-04618c1a01be" />
 
 ---
 
