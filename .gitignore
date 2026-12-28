@@ -1,0 +1,4 @@
+
+# generated / local
+catboost_info/
+*.pkl
