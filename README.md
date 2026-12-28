@@ -4,7 +4,8 @@
 
 The project focuses on the **clinically relevant pre-treatment scenario (baseline / T0)** and benchmarks **unimodal and multimodal learning approaches** under a consistent evaluation protocol.
 
-<img width="1902" height="1025" alt="image" src="https://github.com/user-attachments/assets/13f16ce7-d71a-40d8-b21a-eb4d730808a5" />
+<img width="1906" height="1020" alt="image" src="https://github.com/user-attachments/assets/4ee5c566-881e-4c8d-a4fa-5622de3b570b" />
+
 
 ## Motivation
 
